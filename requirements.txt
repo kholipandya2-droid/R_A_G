@@ -1,0 +1,30 @@
+# --- LangChain ecosystem ---
+
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-huggingface
+langchain-text-splitters
+langchain-groq
+
+# --- Vector store ---
+
+faiss-cpu
+
+# --- Embeddings & reranking ---
+
+sentence-transformers
+
+# --- Sparse retrieval ---
+
+rank-bm25
+
+# --- File handling ---
+
+pypdf
+pandas
+
+# --- Environment ---
+
+python-dotenv
